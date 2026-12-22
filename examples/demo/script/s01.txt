@@ -9,7 +9,7 @@ SHOT 0101 3.0 title | - | TITLE: A lighthouse story / The Last Biscuit | title
 SHOT 0102 4.0 wide | - | CAP[A storm. Forty miles to the nearest shop.]: PLACE[]: A tall white lighthouse on a dark rock in the sea at night, huge waves, rain, one small warm lit window | push_slow
   AMB storm
 
-SHOT 0103 3.0 medium | nora | NAME[Nora — lighthouse keeper]: Nora stands at the kitchen table with a steaming cup of tea and opens a round blue biscuit tin with a hopeful smile | push
+SHOT 0103 3.0 medium | nora | NAME[Nora — lighthouse keeper]: Nora sits at the kitchen table and holds a closed round blue tin with a lid in both hands, a hopeful smile, a steaming cup of tea stands on the table | push
   ~ 0.8
   nora [warm, tired] Tea. A storm… And one last biscuit.
 
@@ -27,11 +27,11 @@ SHOT 0106 3.0 medium | bolt | NAME[Bolt — repair robot]: The robot stands froz
   ~ 0.8
   bolt [innocent] What biscuit? Robots do NOT eat.
 
-SHOT 0107 3.0 two | nora, bolt | Nora leans down and points at the crumbs on the chest of the robot, the robot looks down at its own chest | push_slow
+SHOT 0107 3.0 two | nora, bolt | Nora leans down to the robot and points her finger at its chest, the chest and the grille of the robot are covered with biscuit crumbs, the robot looks down at itself | push_slow
   nora [dry, calm] You have crumbs in your loudspeaker.
   bolt [embarrassed] That is… insulation.
 
-SHOT 0108 3.0 insert | - | SCREEN[BISCUITS EATEN: 14]: PLACE[]: A small round green robot display glowing in the dark | flicker
+SHOT 0108 3.0 insert | - | SCREEN[BISCUITS EATEN: 14]: PLACE[]: A round glass gauge set into dark riveted copper metal, seen very close, the empty glass glows green | flicker
   SFX beep@0.3 beep@0.8
 
 SHOT 0109 9.0 credits | - | CREDITS | none

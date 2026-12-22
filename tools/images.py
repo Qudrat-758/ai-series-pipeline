@@ -98,6 +98,8 @@ def shot_prompt(pr: Project, sh, scene):
     key = own[0] if own else scene.get("place", "")
     place = pr.cfg.get("locations", {}).get(key, key)
     time_ = pr.cfg.get("times", {}).get(scene.get("time", ""), scene.get("time", ""))
+    if own and not own[0]:  # PLACE[]: only the description counts
+        time_ = ""
     where = ", ".join(x for x in (place, time_) if x)
     setting = f" Setting: {where}." if where else ""
     framing = FRAMING.get(sh["framing"], "Shot")

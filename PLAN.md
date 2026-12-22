@@ -58,6 +58,7 @@ output/<name>/                    everything generated                       (no
 - The words "exactly one person" are added to shots with one character: the model likes to draw twins.
 - An expression has to be written into the description of the shot. A smiling card gives a smile even in a sad scene.
 - An image model does not understand "no ...": describe what is there, do not mention what must be absent.
+- Look for accidental logos: the words "green robot display" gave a famous mascot. Describe the thing itself instead.
 
 **Voices**
 - Direction in square brackets works: `[tired, dry]`, `[whispering]`. Words like "excited" or "fast" make the speech rush.
@@ -65,6 +66,7 @@ output/<name>/                    everything generated                       (no
 - Capitals are not sent to the model, they spoil the delivery. Louder words are made afterwards by volume.
 - Two takes and an automatic choice: fewest wrong words, natural length, no clipping. Whisper mishears laughter and
   names: listen to the listed lines and choose by hand with `voices.py take`.
+- Some Russian words are spoken with the wrong stress even with a stress mark ("робот" was). Change the sentence.
 - A reference voice of 10-15 seconds is enough. It must be clean, without music and other voices.
 
 **Editing and sound**

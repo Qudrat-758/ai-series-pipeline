@@ -28,8 +28,9 @@ Each of these folders has a README: what to put there and how to write it. Separ
 **example**: a short scene with two invented characters, in English (`demo`) and in Russian (`demo-ru`).
 
 **Status.** The jobs in `kaggle/jobs` are a cleaned-up copy of jobs that were used to make full episodes of 35-40 minutes.
-After the clean-up everything that runs on your computer was tested again; the Kaggle jobs were only checked for assembly,
-so start with the smoke test and the demo.
+After the clean-up the Russian demo was made from start to finish on Kaggle (December 2026, Windows 11). The English demo
+uses the same jobs and pictures, but its voices were not recorded there. Kaggle changes from time to time, so start with
+the smoke test and the demo.
 
 ## What you need
 
@@ -87,7 +88,7 @@ python tools/kjob.py run smoke --project demo --max-hours 0.2
 
 ## The demo with real pictures and voices
 
-Together this takes roughly 0.6 GPU hours (an estimate from bigger runs) plus the time in the Kaggle queue.
+Together this took 0.43 GPU hours, plus the time in the Kaggle queue. Every redo adds about 0.1 hours: most of it is loading.
 
 **Pictures.** First the character cards: reference portraits that keep a character the same in every shot.
 

@@ -40,6 +40,7 @@ SAFE_HOURS = 6.0             # more GPU hours at once - only with --allow-long
 SESSION_LIMIT_HOURS = 12.0   # Kaggle limit for one session
 GPU_SHAPE = "NvidiaTeslaT4"  # on Kaggle this means two T4 cards at once; one hour costs one hour of quota
 DONE = {"COMPLETE", "ERROR", "CANCEL_ACKNOWLEDGED"}
+DATASET_STATES = ("ready", "pending", "running", "queued", "error", "failed", "deleted")
 QUEUED_LIKE = {"QUEUED", "NEW_SCRIPT"}  # not started yet: no quota is spent
 QUEUE_LIMIT_HOURS = 30.0
 QUEUE_NOTIFY_MIN = 120.0
@@ -196,7 +197,9 @@ def kernel_status(ref: str) -> tuple[str, str]:
 
 def dataset_status(ref: str) -> str:
     out = kaggle("datasets", "status", ref, check=False)
-    for word in ("ready", "pending", "running", "queued", "error", "failed", "deleted"):
+    if re.search(r"\b40[34]\b", out):  # Kaggle answers 403 for a dataset that does not exist
+        return "not found"
+    for word in DATASET_STATES:
         if re.search(rf"\b{word}\b", out, re.I):
             return word
     return out.strip().splitlines()[-1][:200] if out.strip() else "unknown"
@@ -338,7 +341,10 @@ def dataset(name: str, message: str) -> int:
     ref = f"{username()}/{name}"
     meta = {"title": name, "id": ref, "licenses": [{"name": "other"}]}
     (folder / "dataset-metadata.json").write_text(json.dumps(meta, ensure_ascii=True, indent=2), "utf-8")
-    exists = any(x.startswith(f"{ref},") for x in kaggle_retry("datasets", "list", "-m", "--csv").splitlines())
+    before = dataset_status(ref)  # not from "datasets list": it shows only the first 20 datasets
+    if before != "not found" and before not in DATASET_STATES:
+        raise JobError(f"cannot check the dataset {ref}: {before}")
+    exists = before != "not found"
     size = sum(p.stat().st_size for p in files) / 1e6
     say(f"{'updating' if exists else 'creating'} private dataset {ref}: {len(files)} files, {size:.1f} MB")
     if exists:

@@ -14,8 +14,9 @@ Scene file format (lines starting with # are comments):
 SHOT: id, shortest length in seconds, framing | characters in the picture (or -) | description | camera
 The description may start with captions drawn over the picture (they do not go to the image model):
   CAP[narrator box at the top]:  CAPLOW[the same at the bottom]:  SCREEN[text on a screen]:  NAME[Name — who it is]:
-PLACE[name from project.json -> locations, or your own words, or nothing]: - this shot happens elsewhere, not in the
-place of the scene. The description may also be a card: TITLE: small line / Big line     CREDITS (rows come from project.json)     framing "black" - black frame
+PLACE[name from project.json -> locations, or your own words]: - this shot happens elsewhere, not in the
+place of the scene. PLACE[]: - no place and no time of day are added.
+The description may also be a card: TITLE: small line / Big line     CREDITS (rows come from project.json)     framing "black" - black frame
 Shot length = max(number after the id, lead-in + lines + pauses + tail).
 CAPITALS: the whole line in capitals = shouting; single words in capitals = louder words.
 """
