@@ -1,0 +1,68 @@
+{
+  "title": "The Last Biscuit",
+  "language": "en",
+  "style": "Semi-realistic digital painting for a cinematic graphic novel: realistic proportions and anatomy, painterly brush texture, thin subtle dark outlines, warm amber key light, deep blue shadows, rim light, high detail, no text, no speech bubbles.",
+  "locations": {
+    "kitchen": "a small round kitchen inside an old lighthouse: whitewashed stone wall, a wooden table, a brass lamp, a round window with rain on the glass"
+  },
+  "times": {
+    "night": "stormy night"
+  },
+  "characters": {
+    "nora": {
+      "names": ["Nora"],
+      "desc": "a woman about 60 with short curly silver hair, round glasses and a thick yellow knitted sweater",
+      "card": "A painted portrait of a lighthouse keeper, a woman about 60 with short curly silver hair, round glasses, lively grey eyes, a thick yellow knitted sweater, a slight ironic smile.",
+      "card_seeds": [1, 2, 3],
+      "voice": {
+        "design": "Woman, 60 years old, warm slightly husky low voice, ironic and calm, natural everyday speech of a real person, not an announcer.",
+        "sample": "Good evening. The wind is getting stronger, so I closed the shutters and put the kettle on. Nobody is coming tonight, and honestly, that suits me just fine.",
+        "variants": 3,
+        "effect": "none",
+        "tempo": 1.05
+      }
+    },
+    "bolt": {
+      "names": ["Bolt"],
+      "object": true,
+      "desc": "a small round copper repair robot with two big round glass eyes, short metal arms and a loudspeaker grille on the chest",
+      "card": "A small round copper repair robot the size of a bucket, two big round glowing glass eyes, short metal arms, a round loudspeaker grille on the chest, small dents and scratches, friendly.",
+      "card_seeds": [1, 2, 3],
+      "voice": {
+        "design": "Young cheerful male voice, a bit high and fast, very innocent, slightly theatrical, clear diction.",
+        "sample": "All systems are fine, the lamp is clean and the stairs are swept. I also repaired the radio, although nobody asked me to, and it even works.",
+        "variants": 3,
+        "effect": "robot",
+        "tempo": 1.0
+      }
+    }
+  },
+  "sound": {
+    "sfx": {
+      "hit": ["synth:hit", -6],
+      "beep": ["synth:beep", -16],
+      "crunch": ["synth:crunch", -12],
+      "knock": ["synth:knock", -10]
+    },
+    "amb": {
+      "storm": ["synth:storm", -26, {"duck": 4}]
+    },
+    "music": {
+      "theme": ["synth:theme", -20, {"loop": true, "duck": 8, "fade_in": 0.5}]
+    }
+  },
+  "credits": [
+    ["big", "The Last Biscuit"],
+    ["gap", ""],
+    ["head", "Characters"],
+    ["row", "Nora, lighthouse keeper"],
+    ["row", "Bolt, repair robot"],
+    ["gap", ""],
+    ["head", "Made with open models"],
+    ["row", "pictures: FLUX.2 klein 4B"],
+    ["row", "voices: Qwen3-TTS VoiceDesign, Fish Audio S2 Pro"],
+    ["row", "Built with Fish Audio"],
+    ["gap", ""],
+    ["mid", "All characters are invented"]
+  ]
+}

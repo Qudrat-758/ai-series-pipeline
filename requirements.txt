@@ -1,0 +1,8 @@
+# Everything that runs on your computer. The big models run on Kaggle and are installed there by the jobs.
+kaggle>=2.2.5
+six
+numpy>=1.26
+soundfile>=0.12.1
+pyloudnorm>=0.1.1
+opencv-python-headless>=4.9
+Pillow>=10.1

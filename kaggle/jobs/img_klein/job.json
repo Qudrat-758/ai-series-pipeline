@@ -1,0 +1,7 @@
+{
+  "title": "{project} img klein",
+  "gpu": true,
+  "internet": true,
+  "datasets": ["{project}-img-in"],
+  "note": "Character cards and frames, FLUX.2 klein 4B fp16 on two T4. Output: out/img/<name>.png"
+}

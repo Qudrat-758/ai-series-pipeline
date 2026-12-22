@@ -1,0 +1,7 @@
+{
+  "title": "{project} voice design",
+  "gpu": true,
+  "internet": true,
+  "datasets": ["{project}-design-in"],
+  "note": "Invented voices from a text description, Qwen3-TTS VoiceDesign. Output: out/design/<character>_s<k>.wav"
+}

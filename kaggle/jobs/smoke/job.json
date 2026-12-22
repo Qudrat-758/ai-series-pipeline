@@ -1,0 +1,7 @@
+{
+  "title": "{project} smoke test",
+  "gpu": true,
+  "internet": true,
+  "datasets": [],
+  "note": "Checks the connection, GPUs, memory, disk and internet. A couple of minutes."
+}

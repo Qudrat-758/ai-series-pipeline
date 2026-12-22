@@ -1,0 +1,7 @@
+{
+  "title": "{project} voice fish",
+  "gpu": true,
+  "internet": true,
+  "datasets": ["{project}-voice-in"],
+  "note": "All lines of the episode, Fish Audio S2 Pro fp16 on two T4, then a Whisper check. Output: out/cand, out/asr_w*.json"
+}

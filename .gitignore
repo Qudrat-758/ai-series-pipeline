@@ -1,0 +1,65 @@
+# keys
+.env
+.env.*
+!.env.example
+kaggle.json
+access_token
+*.pem
+*.key
+*.ppk
+
+# your materials and everything that is generated
+/input/**
+!/input/**/
+!/input/**/README.md
+/output/*
+!/output/README.md
+/models/
+/kaggle/data/
+/kaggle/build/
+/kaggle/results/
+/kaggle/state.json
+/kaggle/state.tmp
+/kaggle/ledger.jsonl
+*.log
+
+# media: photos, voices, music and videos are never committed by accident
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.heic
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.ogg
+*.oga
+*.m4a
+*.flac
+*.pdf
+*.zip
+*.7z
+*.rar
+
+# models
+*.onnx
+*.pth
+*.pt
+*.safetensors
+*.gguf
+*.npy
+
+# python and editors
+__pycache__/
+*.pyc
+.venv*/
+venv/
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db

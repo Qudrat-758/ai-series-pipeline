@@ -1,0 +1,3 @@
+# Optional: depth maps for the parallax effect (tools/motion.py depth). About 1 GB with the CPU version of torch.
+torch
+transformers>=4.45

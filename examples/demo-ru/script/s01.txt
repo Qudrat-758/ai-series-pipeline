@@ -1,0 +1,38 @@
+# Демо-сцена. Формат описан в README_RU.md и в начале файла tools/script.py.
+# Картинки описаны по-английски: так модель понимает лучше всего. Реплики - по-русски.
+
+== S01 Последнее печенье | place: kitchen | time: night
+
+SHOT 0101 3.0 title | - | TITLE: История с маяка / Последнее печенье | title
+  MUSIC theme@0
+
+SHOT 0102 4.0 wide | - | CAP[Шторм. До ближайшего магазина сорок миль.]: PLACE[]: A tall white lighthouse on a dark rock in the sea at night, huge waves, rain, one small warm lit window | push_slow
+  AMB storm
+
+SHOT 0103 3.0 medium | nora | NAME[Нора — смотрительница маяка]: Nora stands at the kitchen table with a steaming cup of tea and opens a round blue biscuit tin with a hopeful smile | push
+  ~ 0.8
+  nora [warm, tired] Чай. Шторм… И последнее печенье.
+
+SHOT 0104 2.0 insert | - | An empty round blue biscuit tin seen from above on a wooden table, only a few crumbs at the bottom | push_fast
+  MUSIC tapestop@0.1
+  SFX hit@0.3
+
+SHOT 0105 2.5 cu | nora | Nora looks over her glasses straight ahead, narrowed eyes, lips pressed together | hold
+  nora [quiet, dangerous] Болт.
+  ~ 0.5
+  nora [angry] ГДЕ МОЁ ПЕЧЕНЬЕ?!
+
+SHOT 0106 3.0 medium | bolt | NAME[Болт — робот-ремонтник]: The robot stands frozen in the kitchen doorway, big round eyes wide open, biscuit crumbs on its chest | shake
+  SFX crunch@0.2
+  ~ 0.8
+  bolt [innocent] Какое печенье? Роботы НЕ едят.
+
+SHOT 0107 3.0 two | nora, bolt | Nora leans down and points at the crumbs on the chest of the robot, the robot looks down at its own chest | push_slow
+  nora [dry, calm] У тебя крошки в динамике.
+  bolt [embarrassed] Это… утеплитель.
+
+SHOT 0108 3.0 insert | - | SCREEN[СЪЕДЕНО ПЕЧЕНЬЯ: 14]: PLACE[]: A small round green robot display glowing in the dark | flicker
+  SFX beep@0.3 beep@0.8
+
+SHOT 0109 9.0 credits | - | CREDITS | none
+  MUSIC theme@0

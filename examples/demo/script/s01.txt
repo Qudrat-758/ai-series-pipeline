@@ -1,0 +1,38 @@
+# Demo scene. The format is described at the top of tools/script.py.
+# Pictures are described in English: the image model understands it best.
+
+== S01 The Last Biscuit | place: kitchen | time: night
+
+SHOT 0101 3.0 title | - | TITLE: A lighthouse story / The Last Biscuit | title
+  MUSIC theme@0
+
+SHOT 0102 4.0 wide | - | CAP[A storm. Forty miles to the nearest shop.]: PLACE[]: A tall white lighthouse on a dark rock in the sea at night, huge waves, rain, one small warm lit window | push_slow
+  AMB storm
+
+SHOT 0103 3.0 medium | nora | NAME[Nora — lighthouse keeper]: Nora stands at the kitchen table with a steaming cup of tea and opens a round blue biscuit tin with a hopeful smile | push
+  ~ 0.8
+  nora [warm, tired] Tea. A storm… And one last biscuit.
+
+SHOT 0104 2.0 insert | - | An empty round blue biscuit tin seen from above on a wooden table, only a few crumbs at the bottom | push_fast
+  MUSIC tapestop@0.1
+  SFX hit@0.3
+
+SHOT 0105 2.5 cu | nora | Nora looks over her glasses straight ahead, narrowed eyes, lips pressed together | hold
+  nora [quiet, dangerous] Bolt.
+  ~ 0.5
+  nora [angry] WHERE IS MY BISCUIT?!
+
+SHOT 0106 3.0 medium | bolt | NAME[Bolt — repair robot]: The robot stands frozen in the kitchen doorway, big round eyes wide open, biscuit crumbs on its chest | shake
+  SFX crunch@0.2
+  ~ 0.8
+  bolt [innocent] What biscuit? Robots do NOT eat.
+
+SHOT 0107 3.0 two | nora, bolt | Nora leans down and points at the crumbs on the chest of the robot, the robot looks down at its own chest | push_slow
+  nora [dry, calm] You have crumbs in your loudspeaker.
+  bolt [embarrassed] That is… insulation.
+
+SHOT 0108 3.0 insert | - | SCREEN[BISCUITS EATEN: 14]: PLACE[]: A small round green robot display glowing in the dark | flicker
+  SFX beep@0.3 beep@0.8
+
+SHOT 0109 9.0 credits | - | CREDITS | none
+  MUSIC theme@0

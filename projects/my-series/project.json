@@ -1,0 +1,31 @@
+{
+  "title": "",
+  "language": "en",
+  "style": "",
+  "locations": {},
+  "times": {},
+  "characters": {
+    "hero1": {
+      "names": [],
+      "desc": "",
+      "card": "",
+      "card_image": "",
+      "card_seeds": [1, 2, 3],
+      "voice": {
+        "design": "",
+        "sample": "",
+        "variants": 3,
+        "ref_wav": "",
+        "ref_text": "",
+        "effect": "none",
+        "tempo": 1.0
+      }
+    }
+  },
+  "sound": {
+    "sfx": {},
+    "amb": {},
+    "music": {}
+  },
+  "credits": []
+}
