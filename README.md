@@ -2,6 +2,8 @@
 
 [Русская версия](README_RU.md) · [How it works](PLAN.md)
 
+Author: [Qudrat-758](https://github.com/Qudrat-758)
+
 Turns a text storyboard into an animated graphic novel: painted shots with a moving camera, voices with emotion, music,
 sounds, captions, titles and subtitles. The heavy models run on the **free GPUs of your own Kaggle account**; an ordinary
 computer without a graphics card does everything else.
